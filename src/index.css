@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc; /* near white */
+  color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
